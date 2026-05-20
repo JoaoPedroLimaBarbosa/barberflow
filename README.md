@@ -315,9 +315,18 @@ Este projeto foi desenvolvido para fins acadêmicos.
   <p>🪒 <strong>BarberFlow</strong> — Sistema Premium de Agendamento</p>
 </div>
 
-
-
-<img width="3360" height="2100" alt="Imagem 16-05-2026 às 20 44" src="https://github.com/user-attachments/assets/b671bdfe-4be0-44d7-816b-5be33674d362" />
-
+<img width="2216" height="2100" alt="Captura de Tela 2026-05-19 às 16 46 23" src="https://github.com/user-attachments/assets/c2ef65f1-80d4-4176-9960-78f6b23833a3" />
+<img width="1907" height="2100" alt="Captura de Tela 2026-05-19 às 16 45 47" src="https://github.com/user-attachments/assets/5fad0ff8-372d-4793-bcc5-ca2e2babc799" />
+<img width="1935" height="2100" alt="Captura de Tela 2026-05-19 às 16 45 18" src="https://github.com/user-attachments/assets/297d9611-549e-47c7-b833-6c210fbe8973" />
+<img width="1933" height="2100" alt="Captura de Tela 2026-05-19 às 16 45 03" src="https://github.com/user-attachments/assets/cac3fbca-f718-4ffc-ad6f-6076b6facf69" />
+<img width="1954" height="2100" alt="Captura de Tela 2026-05-19 às 16 44 59" src="https://github.com/user-attachments/assets/a42b1f19-ef7b-4568-8461-e84dee8263a1" />
+<img width="1931" height="2100" alt="Captura de Tela 2026-05-19 às 16 44 17" src="https://github.com/user-attachments/assets/bf1a5c11-faff-421d-a928-0ef398bb19fc" />
+<img width="1921" height="2100" alt="Captura de Tela 2026-05-19 às 16 44 13" src="https://github.com/user-attachments/assets/375dd8a8-0e39-4d25-a57c-1f5c947a470b" />
+<img width="1941" height="2100" alt="Captura de Tela 2026-05-19 às 16 44 08" src="https://github.com/user-attachments/assets/2fc96fad-40d8-4742-9da1-17d28dbae21b" />
+<img width="1927" height="2100" alt="Captura de Tela 2026-05-19 às 16 44 02" src="https://github.com/user-attachments/assets/7207802b-cf8d-4489-afe7-bb94ad81f7c1" />
+<img width="1927" height="2100" alt="Captura de Tela 2026-05-19 às 16 43 59" src="https://github.com/user-attachments/assets/e645388e-5642-403d-b4ac-15923b96cc8c" />
+<img width="1957" height="2100" alt="Captura de Tela 2026-05-19 às 16 43 52" src="https://github.com/user-attachments/assets/59976a8e-a3bf-4341-ad9d-efa04b9fd2cb" />
+<img width="1928" height="2100" alt="Captura de Tela 2026-05-19 às 16 43 22" src="https://github.com/user-attachments/assets/60eb1d1c-0e21-441a-948d-042f7e0c34ca" />
+<img width="1886" height="2100" alt="Captura de Tela 2026-05-19 às 16 43 07" src="https://github.com/user-attachments/assets/fb7b0129-2016-4018-be81-0b299ce46872" />
 
 
