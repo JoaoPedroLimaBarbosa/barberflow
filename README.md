@@ -294,6 +294,8 @@ npm run dev
 | Nome | GitHub |
 |---|---|
 | João Pedro Lima Barbosa | [@JoaoPedroLimaBarbosa](https://github.com/JoaoPedroLimaBarbosa) |
+| Davi Silva Soares | [@dvsxx11](https://github.com/dvsxx11) |
+
 
 ## 🎓 Informações Acadêmicas
 
@@ -312,6 +314,8 @@ Este projeto foi desenvolvido para fins acadêmicos.
 
 <div align="center">
   <p>Desenvolvido por <strong>João Pedro Lima Barbosa</strong></p>
+      <p>Desenvolvido por <strong>Davi Silva Soares</strong></p>
+
   <p>🪒 <strong>BarberFlow</strong> — Sistema Premium de Agendamento</p>
 </div>
 
